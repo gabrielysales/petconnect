@@ -1,0 +1,15 @@
+// views/animais/edit.handlebars
+<h2>Editar Animal</h2>
+
+<form action="/animais/editar/{{animal.id}}" method="post">
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{animal.nome}}">
+
+    <label>Espécie:</label>
+    <input type="text" name="especie" value="{{animal.especie}}">
+
+    <label>Raça:</label>
+    <input type="text" name="raca" value="{{animal.raca}}">
+
+    <button type="submit">Salvar</button>
+</form>

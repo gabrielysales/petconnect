@@ -1,0 +1,15 @@
+// views/prestadores/edit.handlebars
+<h2>Editar Prestador</h2>
+
+<form action="/prestadores/editar/{{prestador.id}}" method="post">
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{prestador.nome}}">
+
+    <label>Serviço:</label>
+    <input type="text" name="servico" value="{{prestador.servico}}">
+
+    <label>Telefone:</label>
+    <input type="text" name="telefone" value="{{prestador.telefone}}">
+
+    <button type="submit">Salvar</button>
+</form>

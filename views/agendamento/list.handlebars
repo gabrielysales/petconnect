@@ -1,0 +1,8 @@
+<ul>
+{{#each agendamentos}}
+    <li>
+        {{data}} - {{horario}} - {{servico}} <a href="/agendamento/editar/{{id}}">Editar</a>
+        <a href="/agendamento/deletar/{{id}}">Excluir</a>
+    </li>
+{{/each}}
+</ul>

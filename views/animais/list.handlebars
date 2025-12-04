@@ -1,0 +1,13 @@
+// views/animais/list.handlebars
+<h2>Lista de Animais</h2>
+<a href="/animais/novo">Novo Animal</a>
+
+<ul>
+{{#each animais}}
+    <li>
+        {{nome}} - {{especie}} - {{raca}}
+        <a href="/animais/editar/{{id}}">Editar</a>
+        <a href="/animais/deletar/{{id}}">Excluir</a>
+    </li>
+{{/each}}
+</ul>

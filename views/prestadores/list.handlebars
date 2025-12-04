@@ -1,0 +1,13 @@
+// views/prestadores/list.handlebars
+<h2>Lista de Prestadores</h2>
+<a href="/prestadores/novo">Novo Prestador</a>
+
+<ul>
+{{#each prestadores}}
+    <li>
+        {{nome}} - {{servico}} - {{telefone}}
+        <a href="/prestadores/editar/{{id}}">Editar</a>
+        <a href="/prestadores/deletar/{{id}}">Excluir</a>
+    </li>
+{{/each}}
+</ul>

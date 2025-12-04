@@ -1,0 +1,13 @@
+// views/veterinarios/list.handlebars
+<h2>Lista de Veterinários</h2>
+<a href="/veterinarios/novo">Novo Veterinário</a>
+
+<ul>
+{{#each veterinarios}}
+    <li>
+        {{nome}} - {{crmv}} - {{especialidade}}
+        <a href="/veterinarios/editar/{{id}}">Editar</a>
+        <a href="/veterinarios/deletar/{{id}}">Excluir</a>
+    </li>
+{{/each}}
+</ul>

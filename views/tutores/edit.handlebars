@@ -1,0 +1,15 @@
+// views/tutores/edit.handlebars
+<h2>Editar Tutor</h2>
+
+<form action="/tutores/editar/{{tutor.id}}" method="post">
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{tutor.nome}}">
+
+    <label>Email:</label>
+    <input type="text" name="email" value="{{tutor.email}}">
+
+    <label>Telefone:</label>
+    <input type="text" name="telefone" value="{{tutor.telefone}}">
+
+    <button type="submit">Salvar</button>
+</form>

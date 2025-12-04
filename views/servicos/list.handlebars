@@ -1,0 +1,13 @@
+// views/servicos/list.handlebars
+<h2>Lista de Serviços</h2>
+<a href="/servicos/novo">Novo Serviço</a>
+
+<ul>
+{{#each servicos}}
+    <li>
+        {{nome}} - {{descricao}} - R${{valor}}
+        <a href="/servicos/editar/{{id}}">Editar</a>
+        <a href="/servicos/deletar/{{id}}">Excluir</a>
+    </li>
+{{/each}}
+</ul>

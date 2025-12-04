@@ -1,0 +1,15 @@
+// views/veterinarios/edit.handlebars
+<h2>Editar Veterinário</h2>
+
+<form action="/veterinarios/editar/{{veterinario.id}}" method="post">
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{veterinario.nome}}">
+
+    <label>CRMV:</label>
+    <input type="text" name="crmv" value="{{veterinario.crmv}}">
+
+    <label>Especialidade:</label>
+    <input type="text" name="especialidade" value="{{veterinario.especialidade}}">
+
+    <button type="submit">Salvar</button>
+</form>

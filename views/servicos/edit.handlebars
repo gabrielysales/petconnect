@@ -1,0 +1,15 @@
+// views/servicos/edit.handlebars
+<h2>Editar Serviço</h2>
+
+<form action="/servicos/editar/{{servico.id}}" method="post">
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{servico.nome}}">
+
+    <label>Descrição:</label>
+    <input type="text" name="descricao" value="{{servico.descricao}}">
+
+    <label>Valor:</label>
+    <input type="text" name="valor" value="{{servico.valor}}">
+
+    <button type="submit">Salvar</button>
+</form>

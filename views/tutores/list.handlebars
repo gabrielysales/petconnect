@@ -1,0 +1,13 @@
+// views/tutores/list.handlebars
+<h2>Lista de Tutores</h2>
+<a href="/tutores/novo">Novo Tutor</a>
+
+<ul>
+{{#each tutores}}
+    <li>
+        {{nome}} - {{email}} - {{telefone}}
+        <a href="/tutores/editar/{{id}}">Editar</a>
+        <a href="/tutores/deletar/{{id}}">Excluir</a>
+    </li>
+{{/each}}
+</ul>
